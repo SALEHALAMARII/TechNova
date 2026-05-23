@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechNova | متجر إلكترونيات</title>
+  <meta name="description" content="نموذج أولي احترافي لمتجر إلكترونيات متجاوب مع طلب عبر واتساب." />
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#" class="logo" aria-label="TechNova">
+        <span class="logo-mark">TN</span>
+        <span>TechNova</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#categories">الأقسام</a></li>
+        <li><a href="#products">المنتجات</a></li>
+        <li><a href="#reviews">آراء العملاء</a></li>
+      </ul>
+
+      <button class="cart-button desktop-cart" id="openCartBtn">
+        🛒 السلة <span id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">أجهزة أصلية • عروض مميزة • طلب سريع</span>
+          <h1>تسوّق أحدث الإلكترونيات بتجربة فاخرة وسريعة</h1>
+          <p>
+            نموذج متجر إلكترونيات احترافي مصمم للجوال أولاً، مناسب لعرضه على العملاء وإقناعهم بمشروع تجاري حقيقي.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#products" class="primary-btn">تصفح المنتجات</a>
+            <button class="secondary-btn" id="heroCartBtn">عرض السلة</button>
+          </div>
+
+          <div class="hero-stats">
+            <div><strong>+120</strong><span>منتج</span></div>
+            <div><strong>24/7</strong><span>دعم</span></div>
+            <div><strong>توصيل</strong><span>سريع</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-card glass-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80" alt="هاتف ذكي حديث" />
+            <div class="floating-badge">خصم حتى 35%</div>
+          </div>
+          <div class="mini-product glass-card">
+            <span>الأكثر طلباً</span>
+            <strong>iPhone 15 Pro</strong>
+            <small>$999</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="categories">
+      <div class="section-heading">
+        <span>الأقسام</span>
+        <h2>تصفح حسب الفئة</h2>
+      </div>
+      <div class="categories-grid" id="categoriesGrid"></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <span>منتجات مختارة</span>
+          <h2>عروض إلكترونية مميزة</h2>
+        </div>
+
+        <div class="filter-tabs" id="filterTabs">
+          <button class="active" data-filter="all">الكل</button>
+          <button data-filter="Smartphones">هواتف</button>
+          <button data-filter="Laptops">لابتوبات</button>
+          <button data-filter="Cameras">كاميرات</button>
+          <button data-filter="Headphones">سماعات</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    
+
+    <section class="section container" id="reviews">
+      <div class="section-heading">
+        <span>آراء العملاء</span>
+        <h2>ثقة وتجربة شراء راقية</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>التصميم واضح وسريع، والطلب عبر واتساب يجعل تجربة الشراء سهلة جداً.</p>
+          <strong>أحمد سالم</strong>
+        </article>
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>واجهة ممتازة للجوال، المنتجات تظهر بشكل مرتب واحترافي.</p>
+          <strong>محمد العلي</strong>
+        </article>
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>النموذج يعطي انطباع متجر حقيقي وجاهز للتطوير لاحقاً.</p>
+          <strong>سارة خالد</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo footer-logo">
+          <span class="logo-mark">TN</span>
+          <span>TechNova</span>
+        </a>
+        <p>متجر إلكترونيات عصري يقدم تجربة شراء فاخرة وسريعة.</p>
+      </div>
+      <div>
+        <h3>تواصل معنا</h3>
+        <p>واتساب: +967 700 000 000</p>
+        <p>البريد: info@technova.com</p>
+      </div>
+      <div>
+        <h3>تابعنا</h3>
+        <div class="socials">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <div>
+          <span>سلة التسوق</span>
+          <h2>طلباتك</h2>
+        </div>
+        <button class="icon-btn" id="closeCartBtn">×</button>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>الإجمالي</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button class="whatsapp-btn" id="whatsappBtn">Order via WhatsApp</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="icon-btn modal-close" id="closeModalBtn">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="mobile-sticky">
+    <button id="mobileCartBtn">🛒 السلة <span id="mobileCartCount">0</span></button>
+    <button id="mobileWhatsappBtn">واتساب</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
